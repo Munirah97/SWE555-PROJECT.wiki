@@ -88,13 +88,13 @@ As a matter of fact, the implementation of the visitor management system will be
 In order to provide a useful solution for Visitors Management System, the system shall provide the following functions:
 * FR-1: The system shall allow the visitor to request an access to the facility.
 * FR-2: The system shall allow the security department’s employee to accept/reject the access requests.
-> FR-3: The system shall send a message to the authorized visitor with an electronic access badge.
-FR-4: The system shall allow the authorized visitors to access the facility through the security gate.
-FR-5: The system shall guide the visitor to his/her destination within the facility.
-FR-6: The system shall adjust the room’s temperature based on the number of visitors inside the room.
-FR-7: The system shall restrict the elevator access based on the visitor authorization.
-FR-8: The system shall monitor the air quality within the facility.
-FR-9: The system shall provide a dashboard to display reports about the visitors.
+* FR-3: The system shall send a message to the authorized visitor with an electronic access badge.
+* FR-4: The system shall allow the authorized visitors to access the facility through the security gate.
+* FR-5: The system shall guide the visitor to his/her destination within the facility.
+* FR-6: The system shall adjust the room’s temperature based on the number of visitors inside the room.
+* FR-7: The system shall restrict the elevator access based on the visitor authorization.
+* FR-8: The system shall monitor the air quality within the facility.
+* FR-9: The system shall provide a dashboard to display reports about the visitors.
 
 However, the implementation product will cover 3 main functions. These three ones are FR-4, FR-6 and FR-7. The selected functions to be implemented are explained in further detail through the user stories in the next section.
  

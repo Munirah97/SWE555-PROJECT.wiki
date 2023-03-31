@@ -1,6 +1,4 @@
-# Software Requirements Specification
-# for
-# Visitors Management System
+# Software Requirements Specification for Visitors Management System
 
 Prepared by
 Munirah Ahmed Al Shehab - g202208940

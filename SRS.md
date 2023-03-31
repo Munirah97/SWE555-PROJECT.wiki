@@ -1,9 +1,9 @@
 # Software Requirements Specification for Visitors Management System
 
-Prepared by
-Munirah Ahmed Al Shehab - g202208940
-Ahmed Jawad Alsaeed - g201536270
-Hadi Ibraheem Almansour - g201558130
+**Prepared by**
+* Munirah Ahmed Al Shehab - g202208940
+* Ahmed Jawad Alsaeed - g201536270
+* Hadi Ibraheem Almansour - g201558130
 
 King Fahd University of Petroleum & Minerals
 Embedded Software Engineering (ICS - 555)

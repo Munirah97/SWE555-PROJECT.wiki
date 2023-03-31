@@ -102,35 +102,35 @@ However, the implementation product will cover 3 main functions. These three one
 US-1: As a visitor, I want to access the facility using my electronic badge, so I can save time.
 
 **Confirmation**
-• Visitors have to scan the electronic badge on the security gate reader.
-• If the visitor is authorized, the gate shall open.
-• If the visitor is unauthorized, he will get feedback message.
-• After 3 consecutive unauthorized attempts, the security department will be alerted.
+* Visitors have to scan the electronic badge on the security gate reader.
+* If the visitor is authorized, the gate shall open.
+* If the visitor is unauthorized, he will get feedback message.
+* After 3 consecutive unauthorized attempts, the security department will be alerted.
 
 US-2: As a facility manager, I want the room temperature to automatically adjust so I can provide a great visitor experience while reducing human intervention.
 
 **Confirmation**
-• The system has to count the number of people inside the room.
-• System adjusts the room temperature based on the occupancy of the room and weather condition.
-• if the temperature of the room increased, the system will lower the room temperature.
-• If no visitors inside the room, the room temperature will be ideal.
+* The system has to count the number of people inside the room.
+* System adjusts the room temperature based on the occupancy of the room and weather condition.
+* If the temperature of the room increased, the system will lower the room temperature.
+* If no visitors inside the room, the room temperature will be ideal.
 
 US-3: As a security manager, I want to restrict the visitor access for certain floors so that each floor can be accessed by only authorized visitors.
 
 **Confirmation**
-• Visitors should scan their electronic badge on the elevator reader.
-• If an unauthorized visitor attempts to use the elevator, the elevator’s door will not open, and the visitor will get a feedback message.
-• If access is authorized, the system should identify the destination floor based on the visitor’s information.
-• The elevator will move towards the destination. 
-• Once the elevator reaches the destination, the elevator’s doors will open.
-• The elevator will remain idle unless it is called.
+* Visitors should scan their electronic badge on the elevator reader.
+* If an unauthorized visitor attempts to use the elevator, the elevator’s door will not open, and the visitor will get a feedback message.
+* If access is authorized, the system should identify the destination floor based on the visitor’s information.
+* The elevator will move towards the destination. 
+* Once the elevator reaches the destination, the elevator’s doors will open.
+* The elevator will remain idle unless it is called.
 
 ### 3.2 Non-Functional Requirements
-• Usability: The system should be easy to use and navigate for visitors. It should have an intuitive interface and clear instructions.
-• Security: The system should be secure and prevent unauthorized access. It should have features like data encryption to ensure data privacy and confidentiality.
-• Reliability: The system should always be reliable and available.
-• Scalability: The system should be able to handle an increasing number of visitors, data, and transactions without affecting its performance.
-• Integration: The system should be able to integrate with other systems.
+* Usability: The system should be easy to use and navigate for visitors. It should have an intuitive interface and clear instructions.
+* Security: The system should be secure and prevent unauthorized access. It should have features like data encryption to ensure data privacy and confidentiality.
+* Reliability: The system should always be reliable and available.
+* Scalability: The system should be able to handle an increasing number of visitors, data, and transactions without affecting its performance.
+* Integration: The system should be able to integrate with other systems.
  
 ## Appendix A: Glossary
 

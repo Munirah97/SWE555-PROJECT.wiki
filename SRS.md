@@ -86,9 +86,9 @@ As a matter of fact, the implementation of the visitor management system will be
 ### 3.1 Functional Requirements
 ### 3.1.1 System Functional Requirements
 In order to provide a useful solution for Visitors Management System, the system shall provide the following functions:
-FR-1: The system shall allow the visitor to request an access to the facility.
-FR-2: The system shall allow the security department’s employee to accept/reject the access requests.
-FR-3: The system shall send a message to the authorized visitor with an electronic access badge.
+* FR-1: The system shall allow the visitor to request an access to the facility.
+* FR-2: The system shall allow the security department’s employee to accept/reject the access requests.
+> FR-3: The system shall send a message to the authorized visitor with an electronic access badge.
 FR-4: The system shall allow the authorized visitors to access the facility through the security gate.
 FR-5: The system shall guide the visitor to his/her destination within the facility.
 FR-6: The system shall adjust the room’s temperature based on the number of visitors inside the room.

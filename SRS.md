@@ -48,3 +48,91 @@ Since this product is about replacing the traditional approaches that focus on h
 The major components of this product are connectivity and database reach since its facility and IoT solution. Failing to connect various components can be a catastrophe since users may have horrible experiences as the system will not be able to function at all. However, there are also concerns regarding traditional technologies such as elevators getting stranded.
 
 
+## 2. Overall Description
+
+### 2.1 User Classes and Characteristics
+The visitor’s management system is mainly provided for:
+* Building’s Visitor
+A visitor can book an appointment and receive an electronic access badge for the facility gates, navigation instructions through the facility to reach the targeted office/room, and access to the required facilities (such as check-in system and elevator system) to acquire his needs. 
+
+* Security Department
+The security department can have a full view on the facility visitors through the dashboard such as un-authorized access attempt, number of expected visitors within a period of time, and reported issues.
+ 
+* Facility Management
+The facility management can monitor and control the facility needs based on the expected number of visitors or the number of arrival visitors such as the rooms temperature and the air quality.
+
+### 2.2 Operating Environment
+As a matter of fact, the implementation of the visitor management system will be simulated as proof of concept. The targeted environment shall be cisco packet tracer which is a powerful simulation tool that is used to practice networking, cybersecurity, and Internet of Things applications. It is a heterogenous software that can run on Windows, Linux, Mac, etc. Ultimately, the primary programming language will be python.
+
+### 2.3 Design and Implementation Constraints
+* The system has to function partially offline to overcome in case of internet disconnection.
+* The system must be able to serve multiple users at the same instance.
+* The system should restrict visitors from accessing unauthorized areas.
+* Credentials of visitors are registered by any employee or visitors themselves, and it’s approved by the administrator for security concerns. 
+* The design and implementation environment shall be Cisco Packet Tracer.
+* The system shall be designed in accordance to the rules and protocols applied by the facilities
+
+### 2.4 Assumptions and Dependencies
+* The implementation is dependent on internet access.
+* The building has security gates and elevators.
+* The embedded system should be compatible with current industry equipment such as HVAC, fighter fighting systems and elevator.
+* Visitors' information is available on the visitors' database before the visit. 
+* The visitor shall obtain access information prior to their entry.
+* The visitor has awareness and basic knowledge of how to use electronic badges.
+
+
+## 3. Requirements
+
+### 3.1 Functional Requirements
+### 3.1.1 System Functional Requirements
+In order to provide a useful solution for Visitors Management System, the system shall provide the following functions:
+FR-1: The system shall allow the visitor to request an access to the facility.
+FR-2: The system shall allow the security department’s employee to accept/reject the access requests.
+FR-3: The system shall send a message to the authorized visitor with an electronic access badge.
+FR-4: The system shall allow the authorized visitors to access the facility through the security gate.
+FR-5: The system shall guide the visitor to his/her destination within the facility.
+FR-6: The system shall adjust the room’s temperature based on the number of visitors inside the room.
+FR-7: The system shall restrict the elevator access based on the visitor authorization.
+FR-8: The system shall monitor the air quality within the facility.
+FR-9: The system shall provide a dashboard to display reports about the visitors.
+
+However, the implementation product will cover 3 main functions. These three ones are FR-4, FR-6 and FR-7. The selected functions to be implemented are explained in further detail through the user stories in the next section.
+ 
+### 3.1.2 Functions’ User Stories
+US-1: As a visitor, I want to access the facility using my electronic badge, so I can save time.
+
+**Confirmation**
+• Visitors have to scan the electronic badge on the security gate reader.
+• If the visitor is authorized, the gate shall open.
+• If the visitor is unauthorized, he will get feedback message.
+• After 3 consecutive unauthorized attempts, the security department will be alerted.
+
+US-2: As a facility manager, I want the room temperature to automatically adjust so I can provide a great visitor experience while reducing human intervention.
+
+**Confirmation**
+• The system has to count the number of people inside the room.
+• System adjusts the room temperature based on the occupancy of the room and weather condition.
+• if the temperature of the room increased, the system will lower the room temperature.
+• If no visitors inside the room, the room temperature will be ideal.
+
+US-3: As a security manager, I want to restrict the visitor access for certain floors so that each floor can be accessed by only authorized visitors.
+
+**Confirmation**
+• Visitors should scan their electronic badge on the elevator reader.
+• If an unauthorized visitor attempts to use the elevator, the elevator’s door will not open, and the visitor will get a feedback message.
+• If access is authorized, the system should identify the destination floor based on the visitor’s information.
+• The elevator will move towards the destination. 
+• Once the elevator reaches the destination, the elevator’s doors will open.
+• The elevator will remain idle unless it is called.
+
+### 3.2 Non-Functional Requirements
+• Usability: The system should be easy to use and navigate for visitors. It should have an intuitive interface and clear instructions.
+• Security: The system should be secure and prevent unauthorized access. It should have features like data encryption to ensure data privacy and confidentiality.
+• Reliability: The system should always be reliable and available.
+• Scalability: The system should be able to handle an increasing number of visitors, data, and transactions without affecting its performance.
+• Integration: The system should be able to integrate with other systems.
+ 
+## Appendix A: Glossary
+
+SRS – Software requirement specification
+

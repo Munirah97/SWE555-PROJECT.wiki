@@ -5,6 +5,7 @@ The following diagram illustrates the user interaction with the system functiona
 
 
 # 2. Use Case Description & Activity Diagrams
+
 **Use Case (1) Description – Enter the Facility**
 <table>
   <tr>
@@ -24,7 +25,6 @@ The following diagram illustrates the user interaction with the system functiona
     <td>
 Visitor is granted authorized access to the facility
 Visitor received digital access badge 
-
 </td>
   </tr>
   <tr>
@@ -43,7 +43,8 @@ Visitor received digital access badge
 ![Activity Diagram for Enter the Facility Use Case drawio](https://user-images.githubusercontent.com/48042169/230794624-70f3827c-e0f2-4b7a-b187-883bfd96b6fd.png)
 
 
-**Use Case Description (2) – Control Room Temperature**
+**Use Case (2) Description – Control Room Temperature**
+
 <table>
   <tr>
     <th>Use Case Title</th>
@@ -71,12 +72,14 @@ Visitor received digital access badge
   </tr>
 </table>
 
+
 **Activity Diagram for Control Room Temperature Use Case**
 
 ![Activity Diagram for Control Temperature Use Case drawio](https://user-images.githubusercontent.com/48042169/230794801-a25bdc0b-deae-4721-b28f-1465082ef558.png)
 
 
-**Use Case Description (3) – Request Elevator**
+**Use Case (3) Description – Request Elevator**
+
 <table>
   <tr>
     <th>Use Case Title</th>
@@ -149,11 +152,12 @@ The following table explains the devices that will be used to implement the prop
 <tr>
 <td>Air Cooler</td>
 <td>Device that decreases the temperature at the space</td>
-<td colspan='2'>For controlling room temperature</td>
+<td>For controlling room temperature</td>
 </tr>
 <tr>
 <td>Heating Element</td>
 <td>Device that increases the temperature at the space</td>
+<td>For controlling room temperature</td>
 </tr>
 <tr>
 <td>SBC</td>
